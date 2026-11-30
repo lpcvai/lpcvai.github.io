@@ -13,10 +13,10 @@ const configs = [
             track1: '2PACX-1vQ2PgERUC80J2Wxo4NAuTK48nzcX5r0DEraVvYzDiM_qygKjktmonCCt4C6VnoA5rd3RELyT7Me3bG7',
             track2: '2PACX-1vSrvuX2vIVrbMhoXQtHNjmyFfNKNPS54Euob_a9twSGjb9o_RQjwtpBept5aaWdas4aAhd-SPvX-QHT',
             track3: '2PACX-1vTWF7hlEQnL6yRqQqCF2__RuVL2KkxlVX2kWvuSIaDMAS1IVoRtpkgfx6yZLuuAOysQ48n6z1hQ0dqN',
-        },        
+        },
         pages: {
             introduction: '2PACX-1vQZj_s7_oK39qsDBHVOMGRMVxB7jmZYmc2zDn-tvCAh5uU0uwJxGdDNxJ2Xl9tSd4b4Og3IGX7zTIG2',
-        },    
+        },
     },
     {
         year: '2026',
@@ -53,7 +53,7 @@ async function syncDocs() {
         await fs.promises.rm(config.outputDir, { recursive: true, force: true });
         await fs.promises.rm(config.imagePublicDir, { recursive: true, force: true });
         console.log(`Cleaned up ${config.year} output directories: ${config.outputDir} and ${config.imagePublicDir}`);
-        await fs.promises.mkdir(config.outputDir, { recursive: true});
+        await fs.promises.mkdir(config.outputDir, { recursive: true });
         await fs.promises.mkdir(config.imagePublicDir, { recursive: true });
 
         const docEntries = {
