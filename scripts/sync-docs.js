@@ -13,10 +13,10 @@ const configs = [
             track1: '2PACX-1vQ2PgERUC80J2Wxo4NAuTK48nzcX5r0DEraVvYzDiM_qygKjktmonCCt4C6VnoA5rd3RELyT7Me3bG7',
             track2: '2PACX-1vSrvuX2vIVrbMhoXQtHNjmyFfNKNPS54Euob_a9twSGjb9o_RQjwtpBept5aaWdas4aAhd-SPvX-QHT',
             track3: '2PACX-1vTWF7hlEQnL6yRqQqCF2__RuVL2KkxlVX2kWvuSIaDMAS1IVoRtpkgfx6yZLuuAOysQ48n6z1hQ0dqN',
-        },        
+        },
         pages: {
             introduction: '2PACX-1vQZj_s7_oK39qsDBHVOMGRMVxB7jmZYmc2zDn-tvCAh5uU0uwJxGdDNxJ2Xl9tSd4b4Og3IGX7zTIG2',
-        },    
+        },
     },
     {
         year: '2026',
@@ -32,6 +32,20 @@ const configs = [
             introduction: '2PACX-1vTL2lAqDdNVlPAfH2zJY--nfMVTEwXCEQcv_zp0b1AZXYLSxPc5QxdclLkYi4LMHGwA2UbxMM2nakyR',
         },
     },
+    {
+        year: '2027',
+        outputDir: path.join(process.cwd(), 'src', 'content', '2027_tracks'),
+        imagePublicDir: path.join(process.cwd(), 'public', 'img', '27track_info'),
+        publicImageUrl: '/img/27track_info',
+        tracks: {
+            track1: '2PACX-1vTVHPe9g-D9Yjp96P2wKhLqMvtFMaYKZY1ZbZYK_6EafKAjxgNq3wpPfONLnqe8UvxpK2JXmjxkHvZM',
+            track2: '2PACX-1vSlWzXZ0XgHcElit7OWFtglCD_yLNJMI1NnHuS-rsV51KccgXGMmRatbx6VyExUroX5GrHazPmmjB_j',
+            track3: '2PACX-1vSclp8rUhscPXwlefbSFuJ6egY72nZDpG-3oJCDwuqU0epb39rfl5oBl9-YPO-B1tQDm5JWoUQBuyuB',
+        },
+        pages: {
+            introduction: '2PACX-1vTzsqiJmogFXvhoOpCv5etVw6scG1_M3OTYHVqyPIEH66JN0hq4K5mCAWXQ7b9jIc9hu2792qdEcofD',
+        },
+    },
 ];
 
 async function syncDocs() {
@@ -39,7 +53,7 @@ async function syncDocs() {
         await fs.promises.rm(config.outputDir, { recursive: true, force: true });
         await fs.promises.rm(config.imagePublicDir, { recursive: true, force: true });
         console.log(`Cleaned up ${config.year} output directories: ${config.outputDir} and ${config.imagePublicDir}`);
-        await fs.promises.mkdir(config.outputDir, { recursive: true});
+        await fs.promises.mkdir(config.outputDir, { recursive: true });
         await fs.promises.mkdir(config.imagePublicDir, { recursive: true });
 
         const docEntries = {
