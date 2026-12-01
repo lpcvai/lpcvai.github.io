@@ -178,7 +178,7 @@ export default function Header() {
                 onMouseEnter={() => handleMouseEnter("history")}
                 onMouseLeave={() => handleMouseLeave("history")}
               >
-                <a href="/competitions/c2025">
+                <a href="/competitions/c2026">
                   History{" "}
                   <i
                     className={`fa ${expandedMenus["history"] ? "fa-chevron-up" : "fa-chevron-down"}`}
@@ -190,7 +190,7 @@ export default function Header() {
                   }}
                 >
                   <li>
-                    <a href="/competitions/c2025">Past Workshops</a>
+                    <a href="/competitions/c2026">Past Workshops</a>
                   </li>
                   {/* <li>
                     <a href="/2025LPCVC/introduction">Past Competition</a>
@@ -286,12 +286,12 @@ export default function Header() {
               className={`fa ${expandedMenus["history"] ? "fa-chevron-up" : "fa-chevron-down"}`}
               onClick={() => toggleSubmenu("history")}
             ></i>
-            <a href="/competitions/c2023">History</a>
+            <a href="/competitions/c2026">History</a>
             <ul
               style={{ display: expandedMenus["history"] ? "block" : "none" }}
             >
               <li>
-                <a href="/competitions/c2025">Past Workshops</a>
+                <a href="/competitions/c2026">Past Workshops</a>
               </li>
             </ul>
           </li>
